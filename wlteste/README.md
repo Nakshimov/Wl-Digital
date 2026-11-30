@@ -1,32 +1,10 @@
 # WL Digital
 
-Site estático da WL Digital, publicado no GitHub Pages em:
-https://nakshimov.github.io/Wl-Digital/
+## Antes de publicar — confira os dados e troque os exemplos
 
-## Desenvolvimento
-
-```sh
-bun install --frozen-lockfile
-bun run dev
-```
-
-## Validação
-
-```sh
-bun run lint
-bun x tsc --noEmit
-bun run build
-```
-
-O build gera `dist/client` com prerender da home. O projeto usa `nitro: false`
-e `base: "/Wl-Digital/"` para funcionar como site de projeto no GitHub Pages.
-
-## Publicação
-
-O deploy é manual pela branch `gh-pages`:
-
-1. fazer commit e push normal na `main`;
-2. copiar o conteúdo de `dist/client` para o worktree da `gh-pages`;
-3. fazer commit e push normal na `gh-pages`.
-
-O arquivo `public/.nojekyll` precisa estar no build.
+- **Contato:** telefone/WhatsApp `(61) 3328-4042` (`https://wa.me/556133284042`), e-mail `eventos@wldigital.com.br` e endereço `SRTVN Lote P, Edifício Brasília Rádio Center, Asa Norte, Brasília/DF` ficam em `src/routes/index.tsx`, nos links `wa.me`/`tel:`/`mailto:` e no Schema.org. Confira e troque em todos os lugares.
+- **Horário:** "segunda a sexta, das 08h às 18h" aparece no texto, no cartão de contato e no `openingHoursSpecification` do JSON-LD. Ajuste nas três ocorrências se mudar.
+- **Números da empresa:** "Desde 2002", "24+ anos de mercado", "500+ eventos realizados" e "100% compromisso" são valores de referência. Confirme antes de publicar.
+- **Serviços:** sonorização, painéis de LED e serviços audiovisuais são definidos no array `services` de `src/routes/index.tsx` e alimentam também o `hasOfferCatalog` do JSON-LD. Revise as descrições e inclua preços ou forma de orçamento se desejar.
+- **Fotos e logo:** `hero.jpg`, `service-*.jpg`, `portfolio-*.jpg`, `wl-logo.png`, `og-image.jpg` e os favicons estão em `src/assets/` e `public/`. Substitua por material autorizado da WL Digital e revise os `alt`.
+- **Domínio e SEO:** `siteUrl`, `canonical`, `og:`, `public/robots.txt`, `public/sitemap.xml` e o `base: "/Wl-Digital/"` em `vite.config.ts` apontam para `https://nakshimov.github.io/Wl-Digital/`. Se a publicação mudar de endereço, troque em todos esses arquivos.
